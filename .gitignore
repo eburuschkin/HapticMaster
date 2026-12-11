@@ -1,0 +1,9 @@
+# macOS Finder metadata
+.DS_Store
+
+# Built app, installed here by HapticMaster/build_with_icon.sh, and backups of it
+*.app/
+*.app.orig/
+
+# Local scratch copy of the Chrome extension (the tracked one is extension/)
+/chrome/
